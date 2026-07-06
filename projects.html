@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projects | Jason</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+    <div class="logo">Jason</div>
+
+    <nav id="nav">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="resume.html">Resume</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+    <div class="theme-btn" onclick="toggleDark()">🌙</div>
+
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="hero-left" data-aos="fade-right">
+
+        <h1>My Projects</h1>
+
+        <p>
+            A collection of my professional work in document control,
+            Excel automation, and IT solutions.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FILTER BUTTONS -->
+<section class="about-preview">
+
+    <h2 data-aos="fade-up">Project Categories</h2>
+
+    <div style="text-align:center; margin-bottom:30px;" data-aos="fade-up">
+
+        <button class="btn" onclick="filter('all')">All</button>
+        <button class="btn-outline" onclick="filter('excel')">Excel</button>
+        <button class="btn-outline" onclick="filter('it')">IT</button>
+        <button class="btn-outline" onclick="filter('docs')">Documentation</button>
+
+    </div>
+
+</section>
+
+<!-- PROJECT GRID -->
+<section class="stats">
+
+    <div class="card excel" data-aos="fade-up">
+        <h3>Excel Material Tracker</h3>
+        <p>Automated material tracking system using Excel formulas.</p>
+    </div>
+
+    <div class="card it" data-aos="fade-up">
+        <h3>Document Management System</h3>
+        <p>Structured system for RFIs, MIRs, WIRs tracking.</p>
+    </div>
+
+    <div class="card docs" data-aos="fade-up">
+        <h3>Site Daily Report</h3>
+        <p>Daily construction reporting format for site engineers.</p>
+    </div>
+
+    <div class="card excel" data-aos="fade-up">
+        <h3>Inventory Control Sheet</h3>
+        <p>Excel-based inventory management for construction materials.</p>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Jason Portfolio | All Rights Reserved
+</footer>
+
+<!-- SCRIPTS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

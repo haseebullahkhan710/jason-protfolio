@@ -1,0 +1,13 @@
+portfolio/
+│
+├── index.html
+├── about.html
+├── resume.html
+├── projects.html
+├── contact.html
+│
+├── css/
+│   └── style.css
+│
+└── js/
+    └── script.js
